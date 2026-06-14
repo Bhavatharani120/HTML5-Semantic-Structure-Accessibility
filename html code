@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bhavatharani Portfolio</title>
+
+<meta name="description" content="Portfolio of Bhavatharani, AI & Data Science Student at VSB Engineering College">
+<meta name="keywords" content="Bhavatharani, AI, Data Science, Portfolio, Smart Traffic Monitoring System">
+<meta name="author" content="Bhavatharani">
+
+</head>
+
+<body>
+
+<header>
+    <h1>BHAVATHARANI</h1>
+    <p>Artificial Intelligence and Data Science Student</p>
+
+    <nav aria-label="Main Navigation">
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am Bhavatharani, an Artificial Intelligence and Data Science student at
+        VSB Engineering College. I am passionate about technology, coding, and
+        developing innovative solutions using AI.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>Coding</li>
+        <li>HTML5</li>
+        <li>Problem Solving</li>
+        <li>Artificial Intelligence</li>
+        <li>Data Science</li>
+    </ul>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <article>
+        <h3>Smart Traffic Monitoring System</h3>
+        <p>
+            An AI-based traffic density monitoring system that helps manage traffic
+            congestion by analyzing vehicle movement and traffic density in real time.
+        </p>
+    </article>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <form aria-label="Contact Form">
+
+        <label for="name">Name</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email">Email</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="message">Message</label><br>
+        <textarea id="message" name="message" rows="5" required></textarea><br><br>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+</section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Bhavatharani | VSB Engineering College</p>
+</footer>
+
+</body>
+</html>
